@@ -4,7 +4,6 @@
 
 Built with **React + Vite + TailwindCSS** and powered by a **Node.js + Express + MongoDB** backend, the platform supports **JWT-based role-based authentication**, geolocation features, and Google Maps integration.
 
-Live demo: https://quick-clinic-psi.vercel.app/
 
 ---
 
